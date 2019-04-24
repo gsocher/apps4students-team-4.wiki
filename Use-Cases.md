@@ -17,3 +17,11 @@
 * There will be a reward system for successfully completing a study unit.
 
 * There will be a chat system where the student is able to select a subject and thereby make appointments with other students to form study groups.
+
+* As an User I want to be able to Switch between different screens (adding/deleting/Editing Task, showing calendar) 
+
+* As an User I want to Import/Export Meetings from Google Calendar
+
+* As an User I want to Import/Export Meetings from Apple Calendar
+
+* As an User I want to Import/Export Meetings from Outlook Calendar
