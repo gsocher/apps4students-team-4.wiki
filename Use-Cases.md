@@ -11,6 +11,7 @@
 
 * The student can open a menu sidebar at all times.
 * The student can navigate to various topics in the menu sidebar. (exam planer, calendar, event manager, location finder, reward section, settings) 
+* As an User I want to be able to Switch between different screens (adding/deleting/Editing Task, showing calendar) 
 
 ### Exam planer
 * The student can tell the app which exams he is going to write in the current semester.
@@ -50,5 +51,3 @@
 
 -----------
 * There will be a chat system where the student is able to select a subject and thereby make appointments with other students to form study groups.
-
-* As an User I want to be able to Switch between different screens (adding/deleting/Editing Task, showing calendar) 
